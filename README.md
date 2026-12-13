@@ -62,8 +62,6 @@ Stages 3–6 report the **best epoch on the validation split**, which is slightl
 
 **5-fold cross-validation (Fusion CNN, out-of-fold, final epoch): Macro F1 = 0.811** (folds: 0.809, 0.820, 0.801, 0.816, 0.811; mean 0.811 ± 0.006). This is the number I would trust most.
 
-Kaggle leaderboard score: _<add your score here>_
-
 ### Observations
 
 - RR-interval features carry a lot of signal: a linear model on all features already reaches ~0.71 Macro F1.
